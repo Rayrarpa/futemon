@@ -3,7 +3,14 @@
 [ext_resource type="Script" uid="uid://chb38ly1s16ed" path="res://scripts/inventory.gd" id="1_elp5n"]
 [ext_resource type="Texture2D" uid="uid://c6jvwghqs5daf" path="res://sprites/Inventory/Sample-InventorySlotsSet.png" id="1_kh8if"]
 [ext_resource type="Texture2D" uid="uid://doeuvvpmsraye" path="res://sprites/Inventory/hotbar_selector.png" id="3_njucy"]
-[ext_resource type="Texture2D" uid="uid://bdsh0fn44lc4d" path="res://sprites/Inventory/bill.png" id="4_7uqmy"]
+[ext_resource type="Texture2D" uid="uid://ngod2rwlo43i" path="res://sprites/Inventory/Axe.png" id="4_f0lgf"]
+[ext_resource type="Texture2D" uid="uid://cldfhbrbureee" path="res://sprites/Inventory/AxeGold.png" id="5_ehjro"]
+[ext_resource type="Texture2D" uid="uid://d2ml1hpn6rjs" path="res://sprites/Inventory/FishingRod.png" id="6_gt370"]
+[ext_resource type="Texture2D" uid="uid://cdtf224o70n11" path="res://sprites/Inventory/Pickaxe.png" id="7_w4sxg"]
+[ext_resource type="Texture2D" uid="uid://271qrsxlj3fr" path="res://sprites/Inventory/PickaxeGold.png" id="8_m0rna"]
+[ext_resource type="Texture2D" uid="uid://bosk7jv7srsqu" path="res://sprites/Inventory/Shovel.png" id="9_roh3e"]
+[ext_resource type="Texture2D" uid="uid://bppmgqcnbta53" path="res://sprites/Inventory/ShovelGold.png" id="10_3hw54"]
+[ext_resource type="Texture2D" uid="uid://b5yyrcdacu85p" path="res://sprites/Inventory/HealthPotionMedium.png" id="11_hhcph"]
 
 [node name="CanvasLayer" type="CanvasLayer" unique_id=1132434581 groups=["Inventory", "Inventoryy"]]
 script = ExtResource("1_elp5n")
@@ -34,82 +41,82 @@ offset_right = 68.0
 offset_bottom = 67.0
 texture = ExtResource("3_njucy")
 
-[node name="Bill" type="Sprite2D" parent="Control/NinePatchRect" unique_id=209171615]
-position = Vector2(39, 38)
-scale = Vector2(0.087890655, 0.087890655)
-texture = ExtResource("4_7uqmy")
+[node name="Axe" type="Sprite2D" parent="Control/NinePatchRect" unique_id=112137011]
+position = Vector2(37.08362, 37.248207)
+scale = Vector2(2.4184968, 3.2250128)
+texture = ExtResource("4_f0lgf")
 
-[node name="Bill2" type="Sprite2D" parent="Control/NinePatchRect" unique_id=1998935843]
-position = Vector2(91, 38)
-scale = Vector2(0.087890655, 0.087890655)
-texture = ExtResource("4_7uqmy")
+[node name="AxeGold" type="Sprite2D" parent="Control/NinePatchRect" unique_id=120328787]
+position = Vector2(91.02343, 37.2482)
+scale = Vector2(2.418, 3.221)
+texture = ExtResource("5_ehjro")
 
-[node name="Bill3" type="Sprite2D" parent="Control/NinePatchRect" unique_id=1812075450]
-position = Vector2(146, 38)
-scale = Vector2(0.087890655, 0.087890655)
-texture = ExtResource("4_7uqmy")
+[node name="FishingRod" type="Sprite2D" parent="Control/NinePatchRect" unique_id=1055382959]
+position = Vector2(145.92642, 36.60598)
+scale = Vector2(2.418, 3.221)
+texture = ExtResource("6_gt370")
 
-[node name="Bill4" type="Sprite2D" parent="Control/NinePatchRect" unique_id=770039229]
-position = Vector2(198, 38)
-scale = Vector2(0.087890655, 0.087890655)
-texture = ExtResource("4_7uqmy")
+[node name="Pickaxe" type="Sprite2D" parent="Control/NinePatchRect" unique_id=1644924260]
+position = Vector2(198.42143, 36.60599)
+scale = Vector2(2.418, 3.221)
+texture = ExtResource("7_w4sxg")
 
-[node name="Bill5" type="Sprite2D" parent="Control/NinePatchRect" unique_id=576387280]
-position = Vector2(39, 90.99997)
-scale = Vector2(0.087890655, 0.087890655)
-texture = ExtResource("4_7uqmy")
+[node name="PickaxeGold" type="Sprite2D" parent="Control/NinePatchRect" unique_id=1677461003]
+position = Vector2(38.52841, 91.19387)
+scale = Vector2(2.418, 3.221)
+texture = ExtResource("8_m0rna")
 
-[node name="Bill6" type="Sprite2D" parent="Control/NinePatchRect" unique_id=124599992]
-position = Vector2(91, 90.99997)
-scale = Vector2(0.087890655, 0.087890655)
-texture = ExtResource("4_7uqmy")
+[node name="Shovel" type="Sprite2D" parent="Control/NinePatchRect" unique_id=2047235297]
+position = Vector2(91.98661, 92.47829)
+scale = Vector2(2.418, 3.221)
+texture = ExtResource("9_roh3e")
 
-[node name="Bill7" type="Sprite2D" parent="Control/NinePatchRect" unique_id=1419152338]
-position = Vector2(146, 90.99997)
-scale = Vector2(0.087890655, 0.087890655)
-texture = ExtResource("4_7uqmy")
+[node name="ShovelGold" type="Sprite2D" parent="Control/NinePatchRect" unique_id=2053691493]
+position = Vector2(144.96323, 92.47827)
+scale = Vector2(2.418, 3.221)
+texture = ExtResource("10_3hw54")
 
-[node name="Bill8" type="Sprite2D" parent="Control/NinePatchRect" unique_id=747710408]
-position = Vector2(198, 90.99997)
-scale = Vector2(0.087890655, 0.087890655)
-texture = ExtResource("4_7uqmy")
+[node name="Axe2" type="Sprite2D" parent="Control/NinePatchRect" unique_id=678549830]
+position = Vector2(37.167377, 145.21915)
+scale = Vector2(2.4184968, 3.2250128)
+texture = ExtResource("4_f0lgf")
 
-[node name="Bill9" type="Sprite2D" parent="Control/NinePatchRect" unique_id=1743685056]
-position = Vector2(39, 144.99997)
-scale = Vector2(0.087890655, 0.087890655)
-texture = ExtResource("4_7uqmy")
+[node name="AxeGold2" type="Sprite2D" parent="Control/NinePatchRect" unique_id=1991234548]
+position = Vector2(91.10719, 145.21915)
+scale = Vector2(2.418, 3.221)
+texture = ExtResource("5_ehjro")
 
-[node name="Bill10" type="Sprite2D" parent="Control/NinePatchRect" unique_id=545732878]
-position = Vector2(91, 144.99997)
-scale = Vector2(0.087890655, 0.087890655)
-texture = ExtResource("4_7uqmy")
+[node name="FishingRod2" type="Sprite2D" parent="Control/NinePatchRect" unique_id=619182691]
+position = Vector2(146.01018, 144.57692)
+scale = Vector2(2.418, 3.221)
+texture = ExtResource("6_gt370")
 
-[node name="Bill11" type="Sprite2D" parent="Control/NinePatchRect" unique_id=1800416585]
-position = Vector2(146, 144.99997)
-scale = Vector2(0.087890655, 0.087890655)
-texture = ExtResource("4_7uqmy")
+[node name="Pickaxe2" type="Sprite2D" parent="Control/NinePatchRect" unique_id=1737382251]
+position = Vector2(198.50519, 144.57693)
+scale = Vector2(2.418, 3.221)
+texture = ExtResource("7_w4sxg")
 
-[node name="Bill12" type="Sprite2D" parent="Control/NinePatchRect" unique_id=577636136]
-position = Vector2(198, 144.99997)
-scale = Vector2(0.087890655, 0.087890655)
-texture = ExtResource("4_7uqmy")
+[node name="PickaxeGold2" type="Sprite2D" parent="Control/NinePatchRect" unique_id=815364315]
+position = Vector2(38.61217, 199.16481)
+scale = Vector2(2.418, 3.221)
+texture = ExtResource("8_m0rna")
 
-[node name="Bill13" type="Sprite2D" parent="Control/NinePatchRect" unique_id=243462497]
-position = Vector2(39, 198.99998)
-scale = Vector2(0.087890655, 0.087890655)
-texture = ExtResource("4_7uqmy")
+[node name="Shovel2" type="Sprite2D" parent="Control/NinePatchRect" unique_id=595053504]
+position = Vector2(92.07037, 200.44922)
+scale = Vector2(2.418, 3.221)
+texture = ExtResource("9_roh3e")
 
-[node name="Bill14" type="Sprite2D" parent="Control/NinePatchRect" unique_id=615940299]
-position = Vector2(91, 198.99998)
-scale = Vector2(0.087890655, 0.087890655)
-texture = ExtResource("4_7uqmy")
+[node name="ShovelGold2" type="Sprite2D" parent="Control/NinePatchRect" unique_id=1180292495]
+position = Vector2(145.04698, 200.44922)
+scale = Vector2(2.418, 3.221)
+texture = ExtResource("10_3hw54")
 
-[node name="Bill15" type="Sprite2D" parent="Control/NinePatchRect" unique_id=860917685]
-position = Vector2(146, 198.99998)
-scale = Vector2(0.087890655, 0.087890655)
-texture = ExtResource("4_7uqmy")
+[node name="HealthPotionMedium" type="Sprite2D" parent="Control/NinePatchRect" unique_id=1145757839]
+position = Vector2(198.90302, 201.01186)
+scale = Vector2(2.418, 2.418)
+texture = ExtResource("11_hhcph")
 
-[node name="Bill16" type="Sprite2D" parent="Control/NinePatchRect" unique_id=326015980]
-position = Vector2(198, 198.99998)
-scale = Vector2(0.087890655, 0.087890655)
-texture = ExtResource("4_7uqmy")
+[node name="HealthPotionMedium2" type="Sprite2D" parent="Control/NinePatchRect" unique_id=405494437]
+position = Vector2(197.45822, 93.120514)
+scale = Vector2(2.418, 2.418)
+texture = ExtResource("11_hhcph")

@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://cdl3otyfqs0u6" path="res://sprites/Cenario/chaoCasa.png" id="1_ydpud"]
 [ext_resource type="PackedScene" uid="uid://dhuw5npy0udy7" path="res://person/player.tscn" id="2_lsapi"]
+[ext_resource type="PackedScene" uid="uid://bm2q5pbxrtrq3" path="res://scenes/casa.tscn" id="3_1kcq6"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_1kcq6"]
 texture = ExtResource("1_ydpud")
@@ -63,3 +64,25 @@ shape = SubResource("RectangleShape2D_ebum8")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D4" unique_id=1393785997]
 position = Vector2(502, 393)
 shape = SubResource("RectangleShape2D_ebum8")
+
+[node name="Casa" parent="." unique_id=1167718415 instance=ExtResource("3_1kcq6")]
+visible = false
+position = Vector2(754, 521)
+rotation = -3.141592
+cena_destino = "res://scenes/tiles.tscn"
+
+[node name="Control" type="Control" parent="." unique_id=1705689785]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Label" type="Label" parent="Control" unique_id=934597995]
+modulate = Color(0, 0, 0, 1)
+layout_mode = 0
+offset_left = 489.0
+offset_top = 279.0
+offset_right = 586.0
+offset_bottom = 302.0
+scale = Vector2(0.3193091, 0.3193091)
+text = "PORTA AQUI"

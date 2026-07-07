@@ -66,8 +66,8 @@ func _unhandled_input(event):
 			const COLS = 4
 			const ROWS = 4
 			const CELL_SIZE = 54
-			const OFFSET_X = 0
-			const OFFSET_Y = 0
+			const OFFSET_X = 9
+			const OFFSET_Y = 7
 
 			if event.is_action_pressed("down"):
 				inv_selected = (inv_selected + COLS) % (COLS * ROWS)
